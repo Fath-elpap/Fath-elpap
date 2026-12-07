@@ -22,6 +22,92 @@
 
 ---
 
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 Olist E-Commerce BI
+**Power BI • DAX • Power Query • Data Modeling**
+
+End-to-end business intelligence solution analyzing e-commerce performance across executive, sales, product, and customer views.
+
+<a href="https://github.com/Fath-elpap/Olist-E-Commerce-Business-Intelligence-Analysis">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 Super Store Analysis
+**Power BI • ETL • DAX • Star Schema**
+
+End-to-end analytics project covering sales, returns, shipping, data transformation, and decision-focused reporting.
+
+<a href="https://github.com/Fath-elpap/Super-Store-Analysis">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🏪 Store Analysis
+**Power BI • DAX • Power Query • Data Modeling**
+
+Executive dashboard focused on revenue drivers, profitability, customer targets, and location investment decisions.
+
+<a href="https://github.com/Fath-elpap/Store-Analysis">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ☕ Coffee Sales Analysis
+**Excel • Power Query • Power Pivot • Pivot Tables**
+
+Interactive Excel dashboard analyzing sales performance across 2024–2025 with product and payment breakdowns.
+
+<a href="https://github.com/Fath-elpap/Coffee-Sales-Analysis">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" colspan="2" valign="top">
+
+### 🎓 PL-300 Question Bank
+**Power BI • DAX • Power Query • HTML**
+
+369 practice questions for the Microsoft PL-300 exam in one offline page, each with the scenario in English and Arabic, the answer and the reasoning.
+
+<a href="https://fath-elpap.github.io/Pl_300/">
+  <img src="https://img.shields.io/badge/Open%20Question%20Bank-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/Fath-elpap/Pl_300">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://ahmed-fath-elpap.lovable.app/#projects">
+  <img src="https://img.shields.io/badge/Explore%20All%20Projects-Interactive%20Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
 ## 👨‍💻 About Me
 
 I'm a **Data Analyst** focused on transforming raw data into clear, actionable business insights.
@@ -60,74 +146,6 @@ I work across the full analytics lifecycle — from **data cleaning and modeling
 - 🧱 Star-schema modeling, ETL, and data validation
 - 🤖 Customer segmentation, RFM, clustering, and analytical modeling
 - 💡 Translating analysis into clear business recommendations
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 Olist E-Commerce BI
-**Power BI • DAX • Power Query • Data Modeling**
-
-End-to-end business intelligence solution analyzing e-commerce performance across executive, sales, product, and customer views.
-
-<a href="https://ahmed-fath-elpap.lovable.app/#projects">
-  <img src="https://img.shields.io/badge/View%20Case%20Study-0A66C2?style=for-the-badge"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ☕ Coffee Sales Analysis
-**Excel • Power Query • Power Pivot • Pivot Tables**
-
-Interactive Excel dashboard analyzing sales performance across 2024–2025 with product and payment breakdowns.
-
-<a href="https://ahmed-fath-elpap.lovable.app/#projects">
-  <img src="https://img.shields.io/badge/View%20Case%20Study-0A66C2?style=for-the-badge"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🏪 Store Analysis
-**Power BI • DAX • Power Query • Data Modeling**
-
-Executive dashboard focused on revenue drivers, profitability, customer targets, and location investment decisions.
-
-<a href="https://ahmed-fath-elpap.lovable.app/#projects">
-  <img src="https://img.shields.io/badge/View%20Case%20Study-0A66C2?style=for-the-badge"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📦 Super Store Analysis
-**Power BI • ETL • DAX • Star Schema**
-
-End-to-end analytics project covering sales, returns, shipping, data transformation, and decision-focused reporting.
-
-<a href="https://ahmed-fath-elpap.lovable.app/#projects">
-  <img src="https://img.shields.io/badge/View%20Case%20Study-0A66C2?style=for-the-badge"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://ahmed-fath-elpap.lovable.app/#projects">
-  <img src="https://img.shields.io/badge/Explore%20All%20Projects-Interactive%20Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</div>
 
 ---
 
